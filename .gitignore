@@ -1,0 +1,6 @@
+sim/obj_dir/
+sim/logs/
+1800.2-2017-1.0/
+*.swp
+*~
+.DS_Store
